@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>HINABAKO – The Story of Iwatsuki Begins with a Box</title>
+    <meta
+      name="description"
+      content="HINABAKO is a cultural experience box co-created by Iwatsuki artisans and high school students. Discover dolls, sweets, coupons, and guidebook from the town of dolls."
+    />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <style>
+      body {
+        margin: 0;
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+          sans-serif;
+        color: #222;
+        background: #f7f7fa;
+        line-height: 1.7;
+      }
+
+      header {
+        background: linear-gradient(135deg, #f2d4e4, #f7f3ff);
+        padding: 48px 16px 40px;
+        text-align: center;
+        border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+      }
+
+      header h1 {
+        margin: 0 0 12px;
+        font-size: 28px;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+      }
+
+      header p {
+        margin: 4px 0;
+        font-size: 15px;
+      }
+
+      .tagline {
+        font-size: 18px;
+        margin-top: 16px;
+        font-weight: 600;
+      }
+
+      main {
+        max-width: 960px;
+        margin: 0 auto;
+        padding: 32px 16px 64px;
+      }
+
+      section {
+        margin-bottom: 56px;
+        background: #fff;
+        border-radius: 16px;
+        padding: 24px 20px 28px;
+        box-shadow: 0 10px 30px rgba(15, 23, 42, 0.06);
+      }
+
+      section h2 {
+        margin-top: 0;
+        margin-bottom: 12px;
+        font-size: 22px;
+        border-left: 4px solid #e27aa5;
+        padding-left: 10px;
+      }
+
+      section p {
+        margin: 8px 0;
+        font-size: 15px;
+      }
+
+      .sub {
+        font-size: 13px;
+        color: #666;
+      }
+
+      .grid-2 {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 16px;
+        margin-top: 16px;
+      }
+
+      .card {
+        background: #faf9ff;
+        border-radius: 12px;
+        padding: 16px;
+        border: 1px solid rgba(15, 23, 42, 0.04);
+      }
+
+      .card img {
+        width: 100%;
+        border-radius: 10px;
+        display: block;
+        margin-bottom: 12px;
+        object-fit: cover;
+        max-height: 180px;
+      }
+
+      .card h3 {
+        margin: 0 0 8px;
+        font-size: 17px;
+      }
+
+      .card p {
+        margin: 0;
+        font-size: 14px;
+      }
+
+      .order-price {
+        font-size: 20px;
+        font-weight: 600;
+        margin: 8px 0 12px;
+      }
+
+      .order-list {
+        padding-left: 18px;
+        margin: 0;
+        font-size: 14px;
+      }
+
+      .order-list li {
+        margin: 4px 0;
+      }
+
+      .symbols-intro {
+        font-size: 14px;
+        margin-bottom: 10px;
+      }
+
+      footer {
+        text-align: center;
+        font-size: 12px;
+        color: #888;
+        padding: 16px;
+      }
+
+      @media (min-width: 720px) {
+        header h1 {
+          font-size: 34px;
+        }
+
+        header p {
+          font-size: 16px;
+        }
+
+        .tagline {
+          font-size: 20px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>HINABAKO</h1>
+      <p class="tagline">The Story of Iwatsuki Begins with a Box</p>
+      <p>Bring Hinabako to your home, and open the door to the town of dolls.</p>
+      <p class="sub">Connecting tradition and the present through a small box</p>
+    </header>
+
+    <main>
+      <!-- About Section -->
+      <section id="about">
+        <h2>About HINABAKO</h2>
+        <p>
+          Iwatsuki has been known as the “town of dolls” since the Edo period.
+          We packed the artisans’ spirit and beauty into a small box called
+          HINABAKO.
+        </p>
+        <p>
+          HINABAKO shares a philosophy of connecting tradition and the present
+          — making culture delightful and alive. It was co-created by high
+          school students and local artisans to pass the culture forward.
+        </p>
+      </section>
+
+      <!-- Inside Section -->
+      <section id="inside">
+        <h2>What’s Inside the Box</h2>
+        <p class="sub">
+          Each HINABAKO is carefully curated so that you can feel Iwatsuki at
+          home.
+        </p>
+
+        <div class="grid-2">
+          <div class="card">
+            <img
+              src="https://example.com/doll-kit.jpg"
+              alt="Mini Doll Craft Kit"
+            />
+            <h3>Mini Doll Craft Kit</h3>
+            <p>
+              Make your own Iwatsuki doll with a hands-on kit crafted by Toko
+              Dolls. Includes English instructions.
+            </p>
+          </div>
+
+          <div class="card">
+            <img
+              src="https://example.com/local-sweets.jpg"
+              alt="Local Sweets from Iwatsuki"
+            />
+            <h3>Local Sweets</h3>
+            <p>
+              Tasty and long-lasting treats made by local artisans in Iwatsuki.
+            </p>
+          </div>
+
+          <div class="card">
+            <img
+              src="https://example.com/coupons.jpg"
+              alt="Coupons and tickets"
+            />
+            <h3>Coupons</h3>
+            <p>Discounts and museum tickets to explore the town.</p>
+          </div>
+
+          <div class="card">
+            <img
+              src="https://example.com/guidebook.jpg"
+              alt="Iwatsuki Guidebook"
+            />
+            <h3>Guidebook</h3>
+            <p>
+              Learn about Iwatsuki’s history and culture in one small booklet.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Order Section -->
+      <section id="order">
+        <h2>Order Information</h2>
+        <p class="order-price">1箱あたり 35ドル（送料込み）</p>
+        <ul class="order-list">
+          <li>支払い方法：クレジットカード / PayPal / 銀行振込</li>
+          <li>配送：注文確認後、2週間以内に発送</li>
+          <li>世界中への配送が可能です</li>
+        </ul>
+      </section>
+
+      <!-- Symbols Section -->
+      <section id="symbols">
+        <h2>Iwatsuki Symbols</h2>
+        <p class="symbols-intro">
+          HINABAKO is inspired by the scenes and stories of Iwatsuki. These
+          symbols represent the spirit of the town.
+        </p>
+
+        <div class="grid-2">
+          <div class="card">
+            <img
+              src="https://example.com/toki-no-kane.jpg"
+              alt="Toki no Kane tower"
+            />
+            <h3>時の鐘楼</h3>
+            <p>
+              時の鐘は江戸時代の面影を伝える象徴であり、訪れる人に岩槻の歴史と文化を思い起こさせます。
+            </p>
+          </div>
+
+          <div class="card">
+            <img
+              src="https://example.com/hina-dolls.jpg"
+              alt="Iwatsuki Hina Dolls"
+            />
+            <h3>岩槻ひな人形</h3>
+            <p>
+              幸福と美しさへの願いを込めて作られた手作りの人形。何世紀にもわたって受け継がれてきた岩槻の誇る伝統工芸です。
+            </p>
+          </div>
+
+          <div class="card">
+            <img
+              src="https://example.com/cherry-blossoms.jpg"
+              alt="Cherry blossoms in Iwatsuki"
+            />
+            <h3>岩槻の桜</h3>
+            <p>
+              春の岩槻は、城址公園をはじめとしたまち全体が穏やかな桜色に包まれます。箱を開けることで、その情景に思いをはせるきっかけになります。
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>© HINABAKO Project – Co-created by Iwatsuki artisans and students</p>
+    </footer>
+  </body>
+</html>
